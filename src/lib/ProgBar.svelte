@@ -13,7 +13,7 @@
 
 <style>
 	:root {
-		--barHeight: 70px;
+		--barHeight: 100px;
 		--barWidth: 400px;
 	}
 	hr {
@@ -26,11 +26,13 @@
 	.label {
 		position: relative;
 		color: white;
+		font-family: 'Ubuntu', sans-serif;
 		font-size: 26px;
 	}
 	.percentage {
 		position: relative;
 		color: white;
+		font-family: 'Ubuntu', sans-serif;
 		font-size: 50px;
 	}
 	.container {
